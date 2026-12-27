@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a full stack developer specialized in MERN stack.<br>I'm currently learning next.js and GenAI.<br>Experience in languages like C/CPP, Python, JavaScript, SQL.<br>I'm looking for an opportunity to work on real world projects.<br>Looking for collaboration on full-stack projects.
+I'm a full stack developer specialized in Gen AI.<br>Experience in languages like C/C++, Python, JavaScript, Java, SQL.<br>I'm looking for an opportunity to work on real world projects.<br>Looking for collaboration on full-stack projects.
 
 
 ## 🌐 Socials:
